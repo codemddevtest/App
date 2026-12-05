@@ -1,0 +1,407 @@
+{
+  "base_sha": "08cf078f231fb79030d6edde9484f490e54773d1",
+  "change_source": "compare",
+  "changed_component_count": 10,
+  "changed_components": [
+    ".github",
+    "[root]",
+    "android",
+    "config",
+    "contributingGuides",
+    "eslint-plugin-local-rules",
+    "ios",
+    "patches",
+    "src",
+    "tests"
+  ],
+  "changed_file_count": 178,
+  "changed_function_count": 15,
+  "changed_functions": [
+    "AnimatedEmptyStateBackground.AnimatedEmptyStateBackground",
+    "LeftNavigationTabBarScrollView.updateScrollFades",
+    "Navigation.waitForProtectedRoutes",
+    "ReportActionItem.dismissError",
+    "Split.setDraftSplitTransaction",
+    "WorkspaceOverviewCurrencyGovernmentRateCountryPage.saveCountry",
+    "index.getExchangeRate",
+    "index.native.onWrapperLayout",
+    "index.onThreeDotsPress",
+    "no-role-as-accessibility-label.create",
+    "useApplyWorkspaceCurrencyChange.useApplyWorkspaceCurrencyChange",
+    "useBulkDuplicateReportAction.duplicateSelectedReports",
+    "useConnectedAccountingIntegration.getConnectionDetails",
+    "useCreateNavigationSuggestions.replaceTopmostModalWithAction",
+    "useCreateReport.createReport"
+  ],
+  "deploy_targets": [],
+  "head_sha": "561f0949e976c784788be55aaf2e0a6866778a88",
+  "impacted_test_count": 19,
+  "impacted_tests": [
+    "tests/actions/CreateWorkspaceFlowTest.ts",
+    "tests/actions/IOU/BuildOnyxDataForMoneyRequestTest.ts",
+    "tests/actions/IOU/SearchUpdateTest.ts",
+    "tests/actions/IOUTest/DuplicateTest.ts",
+    "tests/actions/IOUTest/SplitTest.ts",
+    "tests/ui/AnimatedEmptyStateBackgroundTest.tsx",
+    "tests/ui/AvatarWithDisplayNameStatusTest.tsx",
+    "tests/ui/BaseGenericTooltipAccessibilityTest.tsx",
+    "tests/ui/BaseVerifyDomainPageTest.tsx",
+    "tests/ui/ClearReportActionErrorsUITest.tsx",
+    "tests/ui/ConciergePromptBoxTest.tsx",
+    "tests/ui/DomainAccessRestrictedPageTest.tsx",
+    "tests/ui/DomainAlreadyExistsPageTest.tsx",
+    "tests/ui/FilterListTest.tsx",
+    "tests/ui/FloatingActionButtonTest.tsx",
+    "tests/unit/CreateReportMenuItemTest.tsx",
+    "tests/unit/IOUAmountSubmissionTest.ts",
+    "tests/unit/NoRoleAsAccessibilityLabelRuleTest.ts",
+    "tests/unit/SearchRouterNavigationTest.ts"
+  ],
+  "lists_truncated": false,
+  "reason": "Some changed source files have no confirmed impacted test; run the repository's full test suite.",
+  "requires_full_suite": true,
+  "schema_version": 1,
+  "test_selection": [
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "eslint-plugin-local-rules/no-role-as-accessibility-label.js"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/unit/NoRoleAsAccessibilityLabelRuleTest.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "src/components/Search/SearchRouter/useCreateNavigationSuggestions.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/unit/SearchRouterNavigationTest.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "src/hooks/useCreateReport.tsx"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/unit/CreateReportMenuItemTest.tsx"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "src/libs/Navigation/Navigation.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/actions/CreateWorkspaceFlowTest.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "src/libs/actions/IOU/Split.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/unit/IOUAmountSubmissionTest.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "src/pages/inbox/report/AnimatedEmptyStateBackground.tsx"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/ui/AnimatedEmptyStateBackgroundTest.tsx"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/actions/IOU/BuildOnyxDataForMoneyRequestTest.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/actions/IOU/BuildOnyxDataForMoneyRequestTest.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/actions/IOU/SearchUpdateTest.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/actions/IOU/SearchUpdateTest.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/actions/IOUTest/DuplicateTest.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/actions/IOUTest/DuplicateTest.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/actions/IOUTest/SplitTest.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/actions/IOUTest/SplitTest.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/ui/AnimatedEmptyStateBackgroundTest.tsx"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/ui/AnimatedEmptyStateBackgroundTest.tsx"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/ui/AvatarWithDisplayNameStatusTest.tsx"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/ui/AvatarWithDisplayNameStatusTest.tsx"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/ui/BaseGenericTooltipAccessibilityTest.tsx"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/ui/BaseGenericTooltipAccessibilityTest.tsx"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/ui/BaseVerifyDomainPageTest.tsx"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/ui/BaseVerifyDomainPageTest.tsx"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/ui/ClearReportActionErrorsUITest.tsx"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/ui/ClearReportActionErrorsUITest.tsx"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/ui/ConciergePromptBoxTest.tsx"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/ui/ConciergePromptBoxTest.tsx"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/ui/DomainAccessRestrictedPageTest.tsx"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/ui/DomainAccessRestrictedPageTest.tsx"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/ui/DomainAlreadyExistsPageTest.tsx"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/ui/DomainAlreadyExistsPageTest.tsx"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/ui/FilterListTest.tsx"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/ui/FilterListTest.tsx"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/ui/FloatingActionButtonTest.tsx"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/ui/FloatingActionButtonTest.tsx"
+    }
+  ],
+  "unresolved_file_count": 98,
+  "unresolved_files": [
+    "src/CONST/SENTRY_LABEL.ts",
+    "src/components/AttachmentPicker/AttachmentCamera.tsx",
+    "src/components/AttachmentPicker/index.native.tsx",
+    "src/components/AvatarWithDisplayName.tsx",
+    "src/components/EdgeFade.tsx",
+    "src/components/EmptyStateComponent/types.ts",
+    "src/components/FloatingActionButton.tsx",
+    "src/components/MoneyReportHeaderHistoryButton.tsx",
+    "src/components/MoneyRequestConfirmationListFooter/hooks/useReceiptThumbnailSource.ts",
+    "src/components/MoneyRequestReportView/MoneyRequestReportTransactionItem.tsx",
+    "src/components/Navigation/NavigationTabBar/LeftNavigationTabBarScrollView.tsx",
+    "src/components/Navigation/NavigationTabBar/index.tsx",
+    "src/components/PopoverMenu/index.tsx",
+    "src/components/Search/FilterComponents/AdvancedFilters/FilterList.tsx",
+    "src/components/Search/SearchList/ListItem/TransactionListItem/TransactionListItemNarrow.tsx",
+    "src/components/Search/SearchList/ListItem/TransactionListItem/TransactionListItemWide.tsx",
+    "src/components/Search/SearchList/ListItem/TransactionListItem/getSelectableRowAccessibilityState/index.native.ts",
+    "src/components/Search/SearchList/ListItem/TransactionListItem/getSelectableRowAccessibilityState/index.ts",
+    "src/components/Search/SearchList/ListItem/TransactionListItem/getSelectableRowAccessibilityState/types.ts",
+    "src/components/ThreeDotsMenu/index.tsx",
+    "src/components/ThreeDotsMenu/types.ts",
+    "src/components/Tooltip/BaseGenericTooltip/index.native.tsx",
+    "src/components/Tooltip/BaseGenericTooltip/index.tsx",
+    "src/components/WidgetHeaderMenu.tsx",
+    "src/hooks/useApplyWorkspaceCurrencyChange.ts",
+    "src/hooks/useBulkDuplicateReportAction.ts",
+    "src/hooks/useIsCompactLeftNavigationTabBar.ts",
+    "src/hooks/useLocalReceiptThumbnail.ts",
+    "src/languages/de.ts",
+    "src/languages/el.ts",
+    "src/languages/en.ts",
+    "src/languages/es.ts",
+    "src/languages/fr.ts",
+    "src/languages/it.ts",
+    "src/languages/ja.ts",
+    "src/languages/nl.ts",
+    "src/languages/pl.ts",
+    "src/languages/pt-BR.ts",
+    "src/languages/zh-hans.ts",
+    "src/libs/TransactionUtils/index.ts",
+    "src/libs/actions/IOU/Duplicate.ts",
+    "src/libs/actions/IOU/MoneyRequestBuilder.ts",
+    "src/libs/actions/IOU/index.ts",
+    "src/pages/DynamicReferralDetailsPage.tsx",
+    "src/pages/Insights/InsightsTabSelector.tsx",
+    "src/pages/Insights/ai/InsightsAICard.tsx",
+    "src/pages/Insights/ai/InsightsExplainButton.tsx",
+    "src/pages/Insights/charts/InsightsChartMenu.tsx",
+    "src/pages/Insights/charts/InsightsChartWidget.tsx",
+    "src/pages/OnboardingPurpose/BaseOnboardingPurpose.tsx",
+    "src/pages/home/ForYouSection/ConciergePromptBox.tsx",
+    "src/pages/inbox/report/ReportActionItem.tsx",
+    "src/pages/inbox/report/gyroscopeSettings/index.native.ts",
+    "src/pages/inbox/report/gyroscopeSettings/index.ts",
+    "src/pages/inbox/report/gyroscopeSettings/types.ts",
+    "src/pages/inbox/sidebar/FABPopoverContent/FABButtons.tsx",
+    "src/pages/inbox/sidebar/FABPopoverContent/FABFocusableMenuItem.tsx",
+    "src/pages/inbox/sidebar/FABPopoverContent/FABMenuContext.tsx",
+    "src/pages/inbox/sidebar/FABPopoverContent/FABPopoverMenu.tsx",
+    "src/pages/inbox/sidebar/FABPopoverContent/useFABMenuItem.ts",
+    "src/pages/inbox/sidebar/NavigationTabBarAvatar.tsx",
+    "src/pages/iou/request/step/IOURequestStepOdometerImage/index.tsx",
+    "src/pages/iou/request/step/IOURequestStepScan/components/Camera/CameraCapture.tsx",
+    "src/pages/iou/request/step/IOURequestStepScan/components/CameraViewport.tsx",
+    "src/pages/iou/request/step/IOURequestStepScan/components/ReceiptPreviews/index.tsx",
+    "src/pages/iou/request/step/IOURequestStepScan/components/ScannerControlsBar.tsx",
+    "src/pages/iou/request/step/confirmation/submission/useDistanceSubmission.ts",
+    "src/pages/workspace/WorkspaceOverviewCurrencyGovernmentRateCountryPage.tsx",
+    "src/pages/workspace/accounting/types.ts",
+    "src/pages/workspace/accounting/useConnectedAccountingIntegration.tsx",
+    "src/pages/workspace/connections/ConnectionsAccountingPage.tsx",
+    "src/styles/variables.ts",
+    "tests/ui/IOURequestStepScanTest.tsx",
+    "tests/ui/InsightsAICardRowTest.tsx",
+    "tests/ui/InsightsChartWidgetTest.tsx",
+    "tests/ui/LeftNavigationTabBarScrollViewTest.tsx",
+    "tests/ui/MoneyReportHeaderHistoryButtonTest.tsx",
+    "tests/ui/MoneyRequestReportTransactionItemRejectErrorTest.tsx",
+    "tests/ui/OnboardingPurpose.tsx",
+    "tests/ui/PersonalDetailsOnboarding.tsx",
+    "tests/ui/ReferralLearnMoreMenuRowTest.tsx",
+    "tests/ui/TransactionItemRowAccessibilityLabelTest.tsx",
+    "tests/ui/TransactionListItemNarrowTest.tsx",
+    "tests/ui/WorkspaceOnboarding.tsx",
+    "tests/ui/WorkspaceOverviewCurrencyPageTest.tsx",
+    "tests/ui/components/AttachmentPickerDocumentPickerTest.tsx",
+    "tests/ui/components/PopoverMenu.tsx",
+    "tests/unit/ConnectionsAccountingPageQBOTokenExpiryTest.tsx",
+    "tests/unit/ConnectionsPanelGatesTest.tsx",
+    "tests/unit/NoRoleAsAccessibilityLabelRuleTest.ts",
+    "tests/unit/hooks/useBulkDuplicateReportActionTest.ts",
+    "tests/unit/hooks/useDistanceSubmission.test.ts",
+    "tests/unit/hooks/useLocalReceiptThumbnail.test.ts",
+    "tests/unit/pages/RestrictedAction/WorkspaceOwnerRestrictedActionTest.tsx",
+    "tests/unit/useConnectedAccountingIntegrationTest.ts",
+    "tests/unit/useCreateReportPreferredPolicyTest.tsx",
+    "tests/unit/useCreateReportTest.tsx",
+    "tests/unit/useIsCompactLeftNavigationTabBarTest.ts"
+  ]
+}
