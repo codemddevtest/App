@@ -1,0 +1,146 @@
+# Written by CodeMD (codemd.dev) on its own branch to run tests.
+name: CodeMD test run
+'on':
+  push:
+    branches:
+    - codemd-test-runs
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+    - uses: actions/checkout@v4
+    - uses: actions/setup-node@v4
+      with:
+        node-version: 26.12.1
+    - name: 'CodeMD: install dependencies'
+      working-directory: ${{ github.workspace }}
+      env:
+        TEST_CWD: ''
+      run: |
+        install() {
+          if [ -f pnpm-lock.yaml ]; then corepack enable && pnpm install --frozen-lockfile
+          elif [ -f yarn.lock ]; then corepack enable && yarn install
+          elif [ -f package-lock.json ]; then npm ci
+          else npm install; fi
+        }
+        if [ -f package.json ] && [ ! -d node_modules ]; then install; fi
+        if [ -n "$TEST_CWD" ] && [ -f "$TEST_CWD/package.json" ] && [ ! -d "$TEST_CWD/node_modules" ]; then (cd "$TEST_CWD" && install); fi
+        if [ -f pnpm-workspace.yaml ] && [ -n "$TEST_CWD" ] && [ "$TEST_CWD" != "." ]; then
+          corepack enable >/dev/null 2>&1 || true
+          pnpm --filter "{./$TEST_CWD}^..." run --if-present build || echo "Building workspace dependencies failed; running the test anyway."
+        fi
+    - name: 'CodeMD test 1/20: tests/unit/hooks/useSavedAmountInputTest.tsx'
+      working-directory: ${{ github.workspace }}
+      run: bash .codemd/run-test.sh 0
+      timeout-minutes: 10
+      continue-on-error: true
+    - name: 'CodeMD test 2/20: tests/ui/BottomTabBarTest.tsx'
+      working-directory: ${{ github.workspace }}
+      run: bash .codemd/run-test.sh 1
+      timeout-minutes: 10
+      continue-on-error: true
+    - name: 'CodeMD test 3/20: tests/ui/RequireTwoFactorOverlayStackingTest.tsx'
+      working-directory: ${{ github.workspace }}
+      run: bash .codemd/run-test.sh 2
+      timeout-minutes: 10
+      continue-on-error: true
+    - name: 'CodeMD test 4/20: tests/ui/DynamicIOURequestStepCategoryTest.tsx'
+      working-directory: ${{ github.workspace }}
+      run: bash .codemd/run-test.sh 3
+      timeout-minutes: 10
+      continue-on-error: true
+    - name: 'CodeMD test 5/20: tests/unit/hooks/useUpdateTransactionTagTest.ts'
+      working-directory: ${{ github.workspace }}
+      run: bash .codemd/run-test.sh 4
+      timeout-minutes: 10
+      continue-on-error: true
+    - name: 'CodeMD test 6/20: tests/unit/hooks/useUpdateTransactionTaxRateTest.ts'
+      working-directory: ${{ github.workspace }}
+      run: bash .codemd/run-test.sh 5
+      timeout-minutes: 10
+      continue-on-error: true
+    - name: 'CodeMD test 7/20: tests/actions/IOU/MoneyRequestTest.ts'
+      working-directory: ${{ github.workspace }}
+      run: bash .codemd/run-test.sh 6
+      timeout-minutes: 10
+      continue-on-error: true
+    - name: 'CodeMD test 8/20: tests/unit/hooks/useSearchBulkActionsExportTest.ts'
+      working-directory: ${{ github.workspace }}
+      run: bash .codemd/run-test.sh 7
+      timeout-minutes: 10
+      continue-on-error: true
+    - name: 'CodeMD test 9/20: tests/unit/pages/DynamicReportDetailsPage/useReportDetailsDeleteModalTest.ts'
+      working-directory: ${{ github.workspace }}
+      run: bash .codemd/run-test.sh 8
+      timeout-minutes: 10
+      continue-on-error: true
+    - name: 'CodeMD test 10/20: tests/ui/IOURequestStepDistanceTest.tsx'
+      working-directory: ${{ github.workspace }}
+      run: bash .codemd/run-test.sh 9
+      timeout-minutes: 10
+      continue-on-error: true
+    - name: 'CodeMD test 11/20: tests/actions/IOUTest/RejectMoneyRequestTest.ts'
+      working-directory: ${{ github.workspace }}
+      run: bash .codemd/run-test.sh 10
+      timeout-minutes: 10
+      continue-on-error: true
+    - name: 'CodeMD test 12/20: tests/actions/IOUTest/TrackExpenseTest.ts'
+      working-directory: ${{ github.workspace }}
+      run: bash .codemd/run-test.sh 11
+      timeout-minutes: 10
+      continue-on-error: true
+    - name: 'CodeMD test 13/20: tests/actions/IOUTest/UpdateMoneyRequestTest.ts'
+      working-directory: ${{ github.workspace }}
+      run: bash .codemd/run-test.sh 12
+      timeout-minutes: 10
+      continue-on-error: true
+    - name: 'CodeMD test 14/20: tests/ui/IssueNewCardShippingStepsTest.tsx'
+      working-directory: ${{ github.workspace }}
+      run: bash .codemd/run-test.sh 13
+      timeout-minutes: 10
+      continue-on-error: true
+    - name: 'CodeMD test 15/20: tests/ui/MoneyRequestViewInlineFieldsTest.tsx'
+      working-directory: ${{ github.workspace }}
+      run: bash .codemd/run-test.sh 14
+      timeout-minutes: 10
+      continue-on-error: true
+    - name: 'CodeMD test 16/20: tests/ui/MoneyRequestViewTest.tsx'
+      working-directory: ${{ github.workspace }}
+      run: bash .codemd/run-test.sh 15
+      timeout-minutes: 10
+      continue-on-error: true
+    - name: 'CodeMD test 17/20: tests/ui/RadioButtonWithLabelTest.tsx'
+      working-directory: ${{ github.workspace }}
+      run: bash .codemd/run-test.sh 16
+      timeout-minutes: 10
+      continue-on-error: true
+    - name: 'CodeMD test 18/20: tests/ui/ReportActionItemContentCreatedTest.tsx'
+      working-directory: ${{ github.workspace }}
+      run: bash .codemd/run-test.sh 17
+      timeout-minutes: 10
+      continue-on-error: true
+    - name: 'CodeMD test 19/20: tests/ui/ScreenWrapperContainerKeyboardFocusTest.tsx'
+      working-directory: ${{ github.workspace }}
+      run: bash .codemd/run-test.sh 18
+      timeout-minutes: 10
+      continue-on-error: true
+    - name: 'CodeMD test 20/20: tests/ui/TextInputAccessibilityValueTest.tsx'
+      working-directory: ${{ github.workspace }}
+      run: bash .codemd/run-test.sh 19
+      timeout-minutes: 10
+      continue-on-error: true
+    - name: 'CodeMD: determine test result'
+      if: always()
+      working-directory: ${{ github.workspace }}
+      run: bash .codemd/run-test.sh finalize
+    - name: 'CodeMD: keep coverage reports'
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: codemd-coverage-reports
+        path: codemd-reports
+        if-no-files-found: ignore
+        retention-days: 90

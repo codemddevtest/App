@@ -1,0 +1,377 @@
+{
+  "base_sha": "5d80eaaa0226ecdaf85b3c11bff5d884a94794a0",
+  "change_source": "compare",
+  "changed_component_count": 7,
+  "changed_components": [
+    ".claude",
+    "[root]",
+    "android",
+    "contributingGuides",
+    "ios",
+    "src",
+    "tests"
+  ],
+  "changed_file_count": 92,
+  "changed_function_count": 23,
+  "changed_functions": [
+    "AmountInputField.updateCurrency",
+    "ConfirmationStep.renderRow",
+    "DescriptionInputField.saveDescription",
+    "DynamicIOURequestStepDistance.navigateToWaypointEditPage",
+    "DynamicIOURequestStepDistance.submitManualDistance",
+    "DynamicIOURequestStepDistance.submitWaypoints",
+    "DynamicIOURequestStepDistanceManual.navigateToNextPage",
+    "DynamicIOURequestStepDistanceRate.selectDistanceRate",
+    "IOURequestStepDistanceOdometer.navigateToNextPage",
+    "MenuItemAccessibilityContext.useMenuItemAccessibility",
+    "RejectReasonPage.submitRejection",
+    "ReportDetailsDeleteAction.deleteTransaction",
+    "Search.exportToIntegrationOnSearch",
+    "SelectionButton.handleSpaceOrEnterKey",
+    "TrackExpense.commitRequestMoney",
+    "useDeleteReportAction.deleteReportActionAndClose",
+    "useReportDetailsDeleteModal.useReportDetailsDeleteModal",
+    "useRestoreWorkspacesTabOnNavigate.useRestoreWorkspacesTabOnNavigate",
+    "useSavedAmountInput.applyTypedAmount",
+    "useSignOut.useSignOut",
+    "useUpdateTransactionCategory.updateCategory",
+    "useUpdateTransactionTag.updateTag",
+    "useUpdateTransactionTaxRate.updateTaxRate"
+  ],
+  "deploy_targets": [],
+  "head_sha": "5f0429850ed7060c869dcec03cc8eb67aeb551c4",
+  "impacted_test_count": 20,
+  "impacted_tests": [
+    "tests/actions/IOU/MoneyRequestTest.ts",
+    "tests/actions/IOUTest/RejectMoneyRequestTest.ts",
+    "tests/actions/IOUTest/TrackExpenseTest.ts",
+    "tests/actions/IOUTest/UpdateMoneyRequestTest.ts",
+    "tests/ui/BottomTabBarTest.tsx",
+    "tests/ui/DynamicIOURequestStepCategoryTest.tsx",
+    "tests/ui/IOURequestStepDistanceTest.tsx",
+    "tests/ui/IssueNewCardShippingStepsTest.tsx",
+    "tests/ui/MoneyRequestViewInlineFieldsTest.tsx",
+    "tests/ui/MoneyRequestViewTest.tsx",
+    "tests/ui/RadioButtonWithLabelTest.tsx",
+    "tests/ui/ReportActionItemContentCreatedTest.tsx",
+    "tests/ui/RequireTwoFactorOverlayStackingTest.tsx",
+    "tests/ui/ScreenWrapperContainerKeyboardFocusTest.tsx",
+    "tests/ui/TextInputAccessibilityValueTest.tsx",
+    "tests/unit/hooks/useSavedAmountInputTest.tsx",
+    "tests/unit/hooks/useSearchBulkActionsExportTest.ts",
+    "tests/unit/hooks/useUpdateTransactionTagTest.ts",
+    "tests/unit/hooks/useUpdateTransactionTaxRateTest.ts",
+    "tests/unit/pages/DynamicReportDetailsPage/useReportDetailsDeleteModalTest.ts"
+  ],
+  "lists_truncated": false,
+  "reason": "Some changed source files have no confirmed impacted test; run the repository's full test suite.",
+  "requires_full_suite": true,
+  "schema_version": 1,
+  "test_selection": [
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "src/components/ReportActionItem/MoneyRequestViewFields/useSavedAmountInput.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/unit/hooks/useSavedAmountInputTest.tsx"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "src/hooks/useRestoreWorkspacesTabOnNavigate.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/ui/BottomTabBarTest.tsx"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "src/hooks/useSignOut.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/ui/RequireTwoFactorOverlayStackingTest.tsx"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "src/hooks/useUpdateTransactionCategory.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/ui/DynamicIOURequestStepCategoryTest.tsx"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "src/hooks/useUpdateTransactionTag.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/unit/hooks/useUpdateTransactionTagTest.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "src/hooks/useUpdateTransactionTaxRate.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/unit/hooks/useUpdateTransactionTaxRateTest.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "src/libs/actions/IOU/TrackExpense.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/actions/IOU/MoneyRequestTest.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "src/libs/actions/Search.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/unit/hooks/useSearchBulkActionsExportTest.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "src/pages/DynamicReportDetailsPage/hooks/useReportDetailsDeleteModal.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/unit/pages/DynamicReportDetailsPage/useReportDetailsDeleteModalTest.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "src/pages/iou/request/step/DynamicIOURequestStepDistance.tsx"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/ui/IOURequestStepDistanceTest.tsx"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/actions/IOUTest/RejectMoneyRequestTest.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/actions/IOUTest/RejectMoneyRequestTest.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/actions/IOUTest/TrackExpenseTest.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/actions/IOUTest/TrackExpenseTest.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/actions/IOUTest/UpdateMoneyRequestTest.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/actions/IOUTest/UpdateMoneyRequestTest.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/ui/IssueNewCardShippingStepsTest.tsx"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/ui/IssueNewCardShippingStepsTest.tsx"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/ui/MoneyRequestViewInlineFieldsTest.tsx"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/ui/MoneyRequestViewInlineFieldsTest.tsx"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/ui/MoneyRequestViewTest.tsx"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/ui/MoneyRequestViewTest.tsx"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/ui/RadioButtonWithLabelTest.tsx"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/ui/RadioButtonWithLabelTest.tsx"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/ui/ReportActionItemContentCreatedTest.tsx"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/ui/ReportActionItemContentCreatedTest.tsx"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/ui/ScreenWrapperContainerKeyboardFocusTest.tsx"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/ui/ScreenWrapperContainerKeyboardFocusTest.tsx"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/ui/TextInputAccessibilityValueTest.tsx"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/ui/TextInputAccessibilityValueTest.tsx"
+    }
+  ],
+  "unresolved_file_count": 62,
+  "unresolved_files": [
+    "src/components/DatePicker/CalendarPicker/index.tsx",
+    "src/components/HiddenAccessibilityDescription.tsx",
+    "src/components/MenuItem/MenuItem.tsx",
+    "src/components/MenuItem/MenuItemAccessibilityContext.tsx",
+    "src/components/MenuItem/layout/MenuItemRoot.tsx",
+    "src/components/MenuItem/leaves/content/MenuItemFieldValueHTML.tsx",
+    "src/components/MenuItem/presets/MenuItemAvatarNavigation.tsx",
+    "src/components/MenuItem/presets/MenuItemFieldHTML.tsx",
+    "src/components/MoneyRequestHeaderSecondaryActions.tsx",
+    "src/components/MoneyRequestReportView/MoneyRequestReportTotalSpend.tsx",
+    "src/components/Navigation/FlatNavigationBar/FlatNavItem.tsx",
+    "src/components/RadioButton.tsx",
+    "src/components/RadioButtonWithLabel.tsx",
+    "src/components/ReportActionItem/MoneyRequestView.tsx",
+    "src/components/ReportActionItem/MoneyRequestViewFields/AmountInputField.tsx",
+    "src/components/ReportActionItem/MoneyRequestViewFields/DateInputField.tsx",
+    "src/components/ReportActionItem/MoneyRequestViewFields/DescriptionInputField.tsx",
+    "src/components/ScreenWrapper/ScreenWrapperContainer.tsx",
+    "src/components/SelectionButton.tsx",
+    "src/components/SubStepForms/ConfirmationStep.tsx",
+    "src/components/TagPicker/TagPickerModal.tsx",
+    "src/components/TaxPicker/TaxPickerModal.tsx",
+    "src/components/TextInput/BaseTextInput/implementation/index.native.tsx",
+    "src/components/TextWithMiddleEllipsis/index.native.tsx",
+    "src/components/TextWithMiddleEllipsis/index.tsx",
+    "src/components/UploadFile/components/UploadedFileChip.tsx",
+    "src/hooks/useCreateAndApplyCategory.ts",
+    "src/hooks/useDeleteTransactions.ts",
+    "src/hooks/useFollowKeyboardAfterBlur.ts",
+    "src/hooks/useIsFSMasked.ts",
+    "src/hooks/useRecordableAccessibilityLabel.ts",
+    "src/hooks/useRecordableRowAccessibility.ts",
+    "src/hooks/useTextInputAccessibility/index.tsx",
+    "src/libs/Accessibility/shouldUseOptionRowAsMaskedRadio/index.native.ts",
+    "src/libs/Accessibility/shouldUseOptionRowAsMaskedRadio/index.ts",
+    "src/libs/Accessibility/shouldUseOptionRowAsMaskedRadio/types.ts",
+    "src/libs/ReportActionsUtils.ts",
+    "src/libs/actions/IOU/RejectMoneyRequest.ts",
+    "src/libs/actions/IOU/UpdateMoneyRequest.ts",
+    "src/pages/DynamicReportDetailsPage/ReportDetailsDeleteAction.tsx",
+    "src/pages/inbox/report/ContextMenu/useDeleteReportAction.ts",
+    "src/pages/inbox/report/ReportActionItemContentCreated.tsx",
+    "src/pages/inbox/report/ReportActionsList/ReportActionsListContent.tsx",
+    "src/pages/iou/RejectReasonPage.tsx",
+    "src/pages/iou/request/step/DynamicIOURequestStepDistanceManual.tsx",
+    "src/pages/iou/request/step/DynamicIOURequestStepDistanceRate.tsx",
+    "src/pages/iou/request/step/IOURequestStepDistanceOdometer.tsx",
+    "src/types/onyx/OriginalMessage.ts",
+    "tests/unit/CalendarPickerTest.tsx",
+    "tests/unit/MenuItemFSClassTest.tsx",
+    "tests/unit/ReportActionsUtilsTest.ts",
+    "tests/unit/components/MoneyRequestConfirmationList/TagFieldDropdown.test.tsx",
+    "tests/unit/components/MoneyRequestConfirmationList/TaxFieldDropdown.test.tsx",
+    "tests/unit/components/UploadFileTest.tsx",
+    "tests/unit/hooks/useIsFSMaskedTest.tsx",
+    "tests/unit/hooks/useRecordableRowAccessibilityTest.tsx",
+    "tests/unit/hooks/useRestoreWorkspacesTabOnNavigate.test.ts",
+    "tests/unit/hooks/useSavedAmountInputTest.tsx",
+    "tests/unit/hooks/useSignOutTest.ts",
+    "tests/unit/hooks/useUpdateTransactionCategory.test.ts",
+    "tests/unit/hooks/useUpdateTransactionTagTest.ts",
+    "tests/unit/hooks/useUpdateTransactionTaxRateTest.ts"
+  ]
+}
